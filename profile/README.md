@@ -6,6 +6,7 @@ A small independent research institute working on Dynamical Motif Systems Theory
 
 - **[world-model](https://github.com/dmsinstitute/world-model)** — WMFS (World Model Format Specification), FEL (Formal English Language), Lean 4 proof backend, GWM, and `OpenScience_WM`.
 - **[dmst-wm](https://github.com/dmsinstitute/dmst-wm)** — Math and physics world models (`DMST_WM`, `Physics_WM`), the RCD specification, and simulation scripts.
+- **[physide](https://github.com/dmsinstitute/physide)** — Self-hostable PhysIDE website, Hardware Repository catalog, Drones configurator, and open Small Drone hardware.
 - **[franklin](https://github.com/dmsinstitute/franklin)** — Deterministic, agent-native physical engineering platform (PhysIDE), Model Discovery Engine, and relational motif learner.
 - **[dmsinstitute.org](https://github.com/dmsinstitute/dmsinstitute.org)** — Institute website, FEL Precision Dictionary, and in-browser Model Discovery demo.
 - **[planner](https://github.com/dmsinstitute/planner)** — A local-first workspace for projects, tasks, calendar, and notes.
