@@ -15,7 +15,9 @@ A small independent research institute working on Dynamical Motif Systems Theory
 
 Start with the [FEL and WMFS reference implementation](https://github.com/dmsinstitute/world-model).
 It includes the FEL and WMFS command-line tools, the world-model specification,
-a Lean proof backend, and runnable examples. The
+a Lean proof backend, and runnable examples.
+[Community Science](https://dmsinstitute.org/science/) uses these tools to turn
+OpenScience WM records into a searchable Problem Desk. The
 [DMST and physics models](https://github.com/dmsinstitute/dmst-wm) use the same
 format. Try the [FEL Precision Dictionary](https://dmsinstitute.org/fel/) in
 the browser.
