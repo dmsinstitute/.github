@@ -11,6 +11,7 @@ A small independent research institute working on Dynamical Motif Systems Theory
 - **[dmsinstitute.org](https://github.com/dmsinstitute/dmsinstitute.org)** — Institute website, FEL Precision Dictionary, and in-browser Model Discovery demo.
 - **[planner](https://github.com/dmsinstitute/planner)** — A local-first workspace for projects, tasks, calendar, and notes.
 - **[dms-institute-ai](https://github.com/dmsinstitute/dms-institute-ai)** — DeepSeek Harness plugin and profile overlay for FEL, FEEL, Franklin MCP, and Planner.
+- **[ai-coder](https://github.com/dmsinstitute/ai-coder)** — Self-hosted coding-agent workspace based on T3 Code, with model fallback, FEL replies, and remote desktop.
 
 ## FEL and world models
 
@@ -25,7 +26,7 @@ the browser.
 
 ## Licensing
 
-- Code is licensed under **Apache-2.0**.
+- AI Coder is licensed under **MIT**. See each other repository for its code license.
 - See each repository’s data license and third-party notices for records and datasets.
 
 Website: [dmsinstitute.org](https://dmsinstitute.org) · Contact: `contact@dmsinstitute.org`
