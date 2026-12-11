@@ -1,0 +1,28 @@
+# Dynamical Motif Systems Institute
+
+A small independent research institute working on Dynamical Motif Systems Theory (DMST), formal world models, and deterministic physical engineering tools. All public work here is open and machine-checked where applicable.
+
+## Repositories
+
+- **[world-model](https://github.com/dmsinstitute/world-model)** — WMFS (World Model Format Specification), FEL (Formal English Language), Lean 4 proof backend, GWM, and `OpenScience_WM`.
+- **[dmst-wm](https://github.com/dmsinstitute/dmst-wm)** — Math and physics world models (`DMST_WM`, `Physics_WM`), the RCD specification, and simulation scripts.
+- **[franklin](https://github.com/dmsinstitute/franklin)** — Deterministic, agent-native physical engineering platform (PhysIDE), Model Discovery Engine, and relational motif learner.
+- **[dmsinstitute.org](https://github.com/dmsinstitute/dmsinstitute.org)** — Institute website, FEL Precision Dictionary, and in-browser Model Discovery demo.
+- **[planner](https://github.com/dmsinstitute/planner)** — A local-first workspace for projects, tasks, calendar, and notes.
+- **[dms-institute-ai](https://github.com/dmsinstitute/dms-institute-ai)** — DeepSeek Harness plugin and profile overlay for FEL, FEEL, Franklin MCP, and Planner.
+
+## FEL and world models
+
+Start with the [FEL and WMFS reference implementation](https://github.com/dmsinstitute/world-model).
+It includes the FEL and WMFS command-line tools, the world-model specification,
+a Lean proof backend, and runnable examples. The
+[DMST and physics models](https://github.com/dmsinstitute/dmst-wm) use the same
+format. Try the [FEL Precision Dictionary](https://dmsinstitute.org/fel/) in
+the browser.
+
+## Licensing
+
+- Code is licensed under **Apache-2.0**.
+- See each repository’s data license and third-party notices for records and datasets.
+
+Website: [dmsinstitute.org](https://dmsinstitute.org) · Contact: `contact@dmsinstitute.org`
